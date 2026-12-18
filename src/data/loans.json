@@ -1,0 +1,103 @@
+[
+  {
+    "id": "loan-seed-1",
+    "referenceNumber": "LUM-2026-4101",
+    "bookId": "10",
+    "userId": "u-student-1",
+    "status": "Issued",
+    "borrowedAt": "2026-12-14",
+    "dueDate": "2026-12-28",
+    "returnedAt": null,
+    "renewed": false,
+    "finePaid": false,
+    "finePerDay": 10
+  },
+  {
+    "id": "loan-seed-2",
+    "referenceNumber": "LUM-2026-4102",
+    "bookId": "2",
+    "userId": "u-student-1",
+    "status": "Issued",
+    "borrowedAt": "2026-12-06",
+    "dueDate": "2026-12-20",
+    "returnedAt": null,
+    "renewed": false,
+    "finePaid": false,
+    "finePerDay": 10
+  },
+  {
+    "id": "loan-seed-3",
+    "referenceNumber": "LUM-2026-4103",
+    "bookId": "3",
+    "userId": "u-student-1",
+    "status": "Issued",
+    "borrowedAt": "2026-11-29",
+    "dueDate": "2026-12-13",
+    "returnedAt": null,
+    "renewed": false,
+    "finePaid": false,
+    "finePerDay": 10
+  },
+  {
+    "id": "loan-seed-res-1",
+    "referenceNumber": "RES-2026-5101",
+    "bookId": "8",
+    "userId": "u-student-1",
+    "status": "Reserved",
+    "reservedAt": "2026-12-17",
+    "dueDate": null,
+    "returnedAt": null,
+    "finePerDay": 10
+  },
+  {
+    "id": "loan-seed-res-wait",
+    "referenceNumber": "RES-2026-5102",
+    "bookId": "2",
+    "userId": "u-student-2",
+    "status": "Reserved",
+    "reservedAt": "2026-12-16",
+    "dueDate": null,
+    "returnedAt": null,
+    "finePerDay": 10
+  },
+  {
+    "id": "loan-seed-hist-1",
+    "referenceNumber": "LUM-2026-3011",
+    "bookId": "1",
+    "userId": "u-student-1",
+    "status": "Returned",
+    "borrowedAt": "2026-10-01",
+    "dueDate": "2026-10-15",
+    "returnedAt": "2026-10-12",
+    "renewed": false,
+    "finePaid": false,
+    "finePerDay": 10
+  },
+  {
+    "id": "loan-seed-hist-2",
+    "referenceNumber": "LUM-2026-3044",
+    "bookId": "30",
+    "userId": "u-student-1",
+    "status": "Returned",
+    "borrowedAt": "2026-10-20",
+    "dueDate": "2026-11-03",
+    "returnedAt": "2026-11-06",
+    "renewed": false,
+    "finePaid": false,
+    "finePerDay": 10
+  },
+  {
+    "id": "loan-seed-hist-3",
+    "referenceNumber": "LUM-2026-3089",
+    "bookId": "6",
+    "userId": "u-student-1",
+    "status": "Returned",
+    "borrowedAt": "2026-11-05",
+    "dueDate": "2026-11-19",
+    "returnedAt": "2026-11-21",
+    "renewed": false,
+    "finePaid": true,
+    "paidAt": "2026-11-22",
+    "finePerDay": 10
+  }
+]

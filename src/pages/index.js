@@ -1,0 +1,12 @@
+export { LandingPage } from './LandingPage';
+export { LoginPage } from './LoginPage';
+export { RegisterPage } from './RegisterPage';
+export { HomeSearchPage } from './HomeSearchPage';
+export { SearchResultsPage } from './SearchResultsPage';
+export { BookDetailsPage } from './BookDetailsPage';
+export { ConfirmActionPage } from './ConfirmActionPage';
+export { MyBooksPage } from './MyBooksPage';
+export { FinesHistoryPage } from './FinesHistoryPage';
+export { ProfilePage } from './ProfilePage';
+export { LibrarianDashboardPage } from './LibrarianDashboardPage';
+export { HelpPage } from './HelpPage';

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "u-student-1",
+    "name": "Amina Perera",
+    "email": "student@lumina.edu",
+    "password": "Student123",
+    "role": "student",
+    "universityId": "ST-2024-0142",
+    "department": "Computer Science"
+  },
+  {
+    "id": "u-student-2",
+    "name": "Kavinda Jayasinghe",
+    "email": "student2@lumina.edu",
+    "password": "Student123",
+    "role": "student",
+    "universityId": "ST-2024-0289",
+    "department": "Information Systems"
+  },
+  {
+    "id": "u-librarian-1",
+    "name": "Dr. Rohan Silva",
+    "email": "librarian@lumina.edu",
+    "password": "Librarian123",
+    "role": "librarian",
+    "universityId": "LIB-1004",
+    "department": "Central University Library"
+  }
+]
